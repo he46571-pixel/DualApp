@@ -26,6 +26,10 @@
 
 正式版和 Debug 版都在 Release 裡，一般用正式版就好。手機上如果裝的是 Debug 版，不能直接覆蓋裝正式版，要先解除安裝，分身資料會不見。
 
+## 圖片教學與影片
+- 圖片教學＋下載：https://blog.chenqunxue.com/dualapp/
+- 實機影片（YouTube Shorts）：https://youtube.com/shorts/MGAmCOwl6Ro
+
 ## 已知限制
 
 - Chrome 分身不支援
